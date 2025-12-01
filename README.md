@@ -1,16 +1,66 @@
 # hm_shop
 
-A new Flutter project.
+## 项目介绍
 
-## Getting Started
+这是学习黑马的Flutter视频课程时完成的项目实战，是一个基于Flutter的电商应用。
 
-This project is a starting point for a Flutter application.
+## 项目结构
 
-A few resources to get you started if this is your first Flutter project:
+```
+hm_shop/
+├── lib/
+│   ├── api/           # API接口定义
+│   ├── components/    # 通用组件
+│   ├── constans/      # 常量定义
+│   ├── pages/         # 页面组件
+│   ├── routes/        # 路由配置
+│   ├── stores/        # 状态管理
+│   ├── utils/         # 工具类
+│   ├── viewmodels/    # 视图模型
+│   └── main.dart      # 应用入口
+├── android/           # Android平台代码
+├── ios/               # iOS平台代码
+├── linux/             # Linux平台代码
+├── macos/             # macOS平台代码
+├── windows/           # Windows平台代码
+└── web/               # Web平台代码
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 技术栈
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter**：跨平台UI框架
+- **Dart**：编程语言
+- **GetX**：状态管理、路由管理
+- **Dio**：网络请求
+- **SharedPreferences**：本地存储
+- **CarouselSlider**：轮播图组件
+
+## 功能模块
+
+- 首页：轮播图、分类导航、推荐商品、热门商品
+- 分类：商品分类浏览
+- 购物车：商品添加、删除、结算
+- 我的：用户信息、个人设置
+- 登录：用户登录功能
+
+## 运行说明
+
+1. 确保已安装Flutter SDK：[Flutter安装指南](https://docs.flutter.dev/get-started/install)
+2. 克隆项目：`git clone https://github.com/yueyingsk/hm_shop.git`
+3. 进入项目目录：`cd hm_shop`
+4. 获取依赖：`flutter pub get`
+5. 运行项目：`flutter run`
+
+## 开发环境
+
+- Flutter SDK: ^3.10.0
+- Dart SDK: ^3.10.0
+
+## 学习资源
+
+- 黑马Flutter视频课程
+- [Flutter官方文档](https://docs.flutter.dev/)
+
+## 许可证
+
+MIT License
